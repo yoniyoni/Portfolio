@@ -51,5 +51,8 @@ My work is driven by a strong commitment to leveraging technology for social goo
 Contact
 For any inquiries, please use the contact form on the website. You can also download my CV for more information on my professional background.
 
-License
-This project is licensed under the MIT License.
+ License
+
+This project is open for personal and educational use. You may adapt or customize it for your own portfolio.
+
+&copy; 2025 Yonas Birku
